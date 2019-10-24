@@ -3,13 +3,15 @@ Para baixar o aplicativo utilize:
 
 Para testar o aplicativo Alfabetiza Junto, siga alguns passos:
 
-PASSO 1- Ao clicar no link de instalação seu celular irá pedir que permita a instalação de outra fonte, você deve ativar, logo após clique em instalar.
+PASSO 1- Ao clicar no link de instalação, clique em INSTALAR.
 
-PASSO 2- Clique em instalar mesmo assim.
+PASSO 2- Clique em INSTALAR MESMO ASSIM.
 
-PASSO 3- Logo após, clique em Enviar.
+PASSO 3- Logo após, clique em Não enviar.
 
 PASSO 4- Abrir.
+
+
 
 
 

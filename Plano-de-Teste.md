@@ -23,5 +23,5 @@ PASSO 9: Ao clicar no botão de SAIBA MAIS, o aplicativo deverá ser redireciona
 
 ## Após os passos serem reaizados
 Por gentileza, responda a um questionário, a fim de coletarmos informações sobre suas experiências na plataforma através do link:
-            [link para o questionário!] (https://docs.google.com/forms/d/e/1FAIpQLSecUyR5p4nxuaP8s1JVBjE3HQzYxqopVfQoFCuUToSro5k4VA/viewform?usp=sf_link)
+      (https://docs.google.com/forms/d/e/1FAIpQLSecUyR5p4nxuaP8s1JVBjE3HQzYxqopVfQoFCuUToSro5k4VA/viewform?usp=sf_link)
         
